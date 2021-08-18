@@ -6,7 +6,7 @@
     >
   </li>
 </ul>
-<h1>💅🏻 Team Collaboration Tool</h1>
+<h1>💅🏻 Collaboration Tool</h1>
 <ul>
   <li><a href="https://hifi-club.atlassian.net/wiki/spaces/HIFI/overview">💬 Confluence</a></li>
   <li><a href="https://hifi-club.atlassian.net/jira/software/projects/FE/code">✨ Jira : FE</a></li>
