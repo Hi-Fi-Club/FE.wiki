@@ -97,5 +97,5 @@
   - 팀원의 리뷰엔 할말이 없으면 대댓글은 안달더라도 이모티콘 반응 정도는 해주자~🙌
 - html 의 id 혹은 className은 `snake__case` 로 한다. (ex: `label__description`)
 - JSX의 최상단 태그를 _StyledComponent_ 로 표현하고 `__Layout`으로 맞춘다. (ex: `<TitleLayout>`)  
-   - [2021.09.19 StyledComponent : Naming Convention](https://github.com/Hi-Fi-Club/FE/wiki/Styled-Components-:-Naming-Convention) 
+   - [2021.09.19 Styled Components : Naming Convention](https://github.com/Hi-Fi-Club/FE/wiki/Styled-Components-:-Naming-Convention) 
 - 함수표현식으로 써서 콜백으로 써먹자!
