@@ -33,20 +33,22 @@
 
       <div> <!-- 2. Row / Col (optional) -->
           <div> <!-- 3. Box -->
-          <ul> <!-- 3. List  -->
-              <li> <!-- 3. Item  -->
-                  <span>Text</span> <!-- 3. Text  -->
-              </li>
-          </ul>
+            <ul> <!-- 3. List  -->
+                <li> <!-- 3. Item  -->
+                    <span>Text</span> <!-- 3. Text  -->
+                </li>
+            </ul>
+          </div>
       </div>
 
       <div> <!-- 2. Row / Col (optional) -->
           <div> <!-- 3. Box -->
-          <ul> <!-- 3. List  -->
-              <li> <!-- 3. Item  -->
-                  <span>Text</span> <!-- 3. Text  -->
-              </li>
-          </ul>
+            <ul> <!-- 3. List  -->
+                <li> <!-- 3. Item  -->
+                    <span>Text</span> <!-- 3. Text  -->
+                </li>
+            </ul>
+          </div>
       </div>
 
   </div>
