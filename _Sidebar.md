@@ -24,8 +24,7 @@
 <details>
   <summary>⛑ Meeting Notes</summary>
   <ul>
-    <li>테스트1</li>
-    <li>테스트2</li>
+    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/회의록---2021.09.17">2021.09.17</a></li>
   </ul>
 </details>
 <!-- 
