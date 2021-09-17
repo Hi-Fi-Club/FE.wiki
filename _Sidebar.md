@@ -1,11 +1,8 @@
 <h1>📆 Planning</h1>
 <ul>
   <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Tech-Stack">🛠 Tech Stack</a></li>
-  <li>
-    <a href="https://www.figma.com/file/Qj2sTjNXQttMfMqSzppaPm/Prototype?node-id=0%3A1"
-      >🧑🏻‍🎨 Wireframe (Figma)</a
-    >
-  </li>
+  <li><a href="https://www.figma.com/file/Qj2sTjNXQttMfMqSzppaPm/Prototype?node-id=0%3A1">🧑🏻‍🎨 Wireframe (Figma)</a></li>
+  <li><a href="https://docs.google.com/spreadsheets/d/14MUUb2WoEy9DQ21XP7dWKrCmd-KZnWZDsGwa8psQaxQ/edit?usp=sharing">📄 Backlog</a></li>
 </ul>
 <h1>🧚🏻 Ground Rule</h1>
 <ul>
