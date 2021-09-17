@@ -54,7 +54,7 @@
   </div>
   ```
 - 예시 이미지  
-    <img src="https://user-images.githubusercontent.com/33610315/133806476-1e36da26-a158-4645-b2dc-b365e95074bf.png" width="500"/>
+    <img src="https://user-images.githubusercontent.com/33610315/133806476-1e36da26-a158-4645-b2dc-b365e95074bf.png" width="800"/>
 
 
 **5)** 지양해야 할 사항들
