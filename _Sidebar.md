@@ -6,14 +6,32 @@
     >
   </li>
 </ul>
-<h1>💅🏻 Collaboration Tool</h1>
-<ul>
-  <li><a href="https://hifi-club.atlassian.net/wiki/spaces/HIFI/overview">💬 Confluence</a></li>
-  <li><a href="https://hifi-club.atlassian.net/jira/software/projects/FE/code">✨ Jira : FE</a></li>
-  <li><a href="https://hifi-club.atlassian.net/jira/software/projects/BE/code">🔅 Jira : BE</a></li>
-</ul>
 <h1>🧚🏻 Ground Rule</h1>
 <ul>
   <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Git-Strategy">🌹 Git Strategy</a></li>
   <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Code-Convention">🌼 Code Convention</a></li>
 </ul>
+<!-- 
+<h1>🧚🏻 Ground Rule</h1>
+<ul>
+  <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Git-Strategy">🌹 Git Strategy</a></li>
+  <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Code-Convention">🌼 Code Convention</a></li>
+</ul> 
+-->
+<h1>💬 Communication</h1>
+<details>
+  <summary>⛑  Meeting Notes</summary>
+  <ul>
+    <li>테스트1</li>
+    <li>테스트2</li>
+  </ul>
+</details>
+<!-- 
+<details>
+  <summary>😮‍💨 Weekly Retrospective</summary>
+  <ul>
+    <li>테스트1</li>
+    <li>테스트2</li>
+  </ul>
+</details> 
+-->
