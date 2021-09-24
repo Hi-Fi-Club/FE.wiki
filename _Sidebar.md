@@ -3,6 +3,9 @@
   <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Tech-Stack">🛠 Tech Stack</a></li>
   <li><a href="https://www.figma.com/file/Qj2sTjNXQttMfMqSzppaPm/Prototype?node-id=0%3A1">🧑🏻‍🎨 Wireframe (Figma)</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/14MUUb2WoEy9DQ21XP7dWKrCmd-KZnWZDsGwa8psQaxQ/edit?usp=sharing">📄 Backlog</a></li>
+<!--
+  <li><a href="https://docs.google.com/presentation/d/1bM0fOTYIcmOCfHc9PV4x6PQfXE8X9tz4xOdV60fS_sA/edit#slide=id.p">🌁 HIFI 초안</a></li>
+-->
 </ul>
 <h1>🧚🏻 Ground Rule</h1>
 <ul>
