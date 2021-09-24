@@ -24,10 +24,11 @@
 <details>
   <summary>⛑ Meeting Notes</summary>
   <ul>
-    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.20-(Confluence)">2021.07.20 (Confluence)</a></li>
-    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.21-(Confluence)">2021.07.21 (Confluence)</a></li>
-    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.23-(Confluence)">2021.07.23 (Confluence)</a></li>
-    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.28-(Confluence)">2021.07.28 (Confluence)</a></li>
+
+    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.20-(from-Jira)">2021.07.20 (from Jira)</a></li>
+    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.21-(from-Jira)">2021.07.21 (from Jira)</a></li>
+    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.23-(from-Jira))">2021.07.23 (from Jira)</a></li>
+    <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.07.28-(from-Jira)">2021.07.28 (from Jira)</a></li>
     <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/회의록---2021.09.17">2021.09.17</a></li>
     <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.09.23">2021.09.23</a></li>
   </ul>
